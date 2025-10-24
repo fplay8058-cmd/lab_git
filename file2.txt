@@ -1,0 +1,2 @@
+This is a test.
+Ещё одна строка для file2.txt
